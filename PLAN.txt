@@ -1,0 +1,12 @@
+whole workload:
+- cli representation
+- network clustering feature
+- leaf worker module (take variants, process, report once cracked)
+- master module
+
+
+1. create a leaf worker module, possibly running on current machine
+    - a basic CPU scenario
+    - a possible opencl/vulkan scenario
+2. create a master module and clusterized task distribution
+3. create a nice keygen like GUI
